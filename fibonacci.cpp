@@ -1,0 +1,24 @@
+class Solution {
+public:
+        
+int fib(int n)
+{
+    if(n<=1)
+    {
+        return n;
+    }
+    
+    return fib(n-1)+fib(n-2);
+}
+
+void main()
+{
+    int n;
+    cout<<"Enter the number of elements";
+    cin>>n;
+   cout<<fib(n);
+    
+}
+        
+    
+};
